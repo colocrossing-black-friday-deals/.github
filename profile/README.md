@@ -2,6 +2,8 @@ ColoCrossing's Black Friday sale went live on LowEndTalk on November 25 with two
 
 Here's what this article covers: the full Black Friday 2026 pricing with the discount math, what happened to the stock, the currently available plans and code, which tier fits which job, and the contract details worth knowing before you pay for a year up front.
 
+<img width="2879" height="1180" alt="image" src="https://github.com/user-attachments/assets/ead9dbda-4a80-4a11-b623-8f929883c08f" />
+
 > **Quick verdict:** For a cheap VPS today, the 4GB plan at $70.31 for the first year (with the current code) is the sensible pick; the 1GB at $19.91/year works for a static landing page or a test box. The $20 dedicated server is sold out, and standard dedicated machines reportedly start around $34.95/month. 👉 [Check ColoCrossing's current VPS plans, stock, and prices](https://cloud.colocrossing.com/aff.php?aff=1304)
 
 ## What Black Friday 2026 actually offered
